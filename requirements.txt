@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+chromadb>=1.0,<2
+groq>=1.0,<2
+python-dotenv>=1.0
+# for tests
+pytest
+httpx
